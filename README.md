@@ -1,0 +1,2 @@
+# weekend-learning
+learnign git
